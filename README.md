@@ -26,15 +26,25 @@ I'm an IT student interested in **computer networking, infrastructure, Linux, an
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,flask,react,sqlite,postgresql" alt="Programming languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=java" height="48" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=flask" height="48" alt="Flask" />
+  <img src="https://skillicons.dev/icons?i=react" height="48" alt="React" />
+  <img src="https://skillicons.dev/icons?i=sqlite" height="48" alt="SQLite" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL" />
   <br />
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,git,github,vscode" alt="Systems and development tools" />
+  <img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux" />
+  <img src="https://skillicons.dev/icons?i=ubuntu" height="48" alt="Ubuntu" />
+  <img src="https://skillicons.dev/icons?i=windows" height="48" alt="Windows" />
+  <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code" />
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-Network_Labs-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/VirtualBox-Virtualization-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
-  <img src="https://img.shields.io/badge/Discord.py-Bot_Development-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-Network_Labs-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
+  <img src="https://img.shields.io/badge/VirtualBox-Virtualization-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+  <img src="https://img.shields.io/badge/Discord.py-Bot_Development-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.py" />
 </p>
 
 <hr />
@@ -53,10 +63,10 @@ I'm an IT student interested in **computer networking, infrastructure, Linux, an
         <li>Receive Discord alerts on outages and recovery</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Flask-222222?style=flat-square&logo=flask&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Flask-222222?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -69,9 +79,9 @@ I'm an IT student interested in **computer networking, infrastructure, Linux, an
         <li>Provide a custom server verification system</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white" />
-        <img src="https://img.shields.io/badge/YouTube_API-FF0000?style=flat-square&logo=youtube&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white" alt="discord.py" />
+        <img src="https://img.shields.io/badge/YouTube_API-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube API" />
       </p>
     </td>
   </tr>
