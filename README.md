@@ -11,19 +11,19 @@
 
 <hr />
 
-## 👩‍💻 About Me
+## About Me
 
 I'm an IT student interested in **computer networking, infrastructure, Linux, and system administration**. I enjoy learning how devices communicate, troubleshooting network issues, and building practical tools with Python.
 
-- 🌐 Focused on **networking and infrastructure**
-- 🔭 Building **Netwatch**, a network monitoring dashboard
-- 🤖 Developed **Cosmopings**, a Discord bot for YouTube notifications and server verification
-- 🌱 Currently learning **CCNA**, Linux administration, and network troubleshooting
-- 🎯 Working towards a career in **network engineering**
+- Focused on **networking and infrastructure**
+- Building **Netwatch**, a network monitoring dashboard
+- Developed **Cosmopings**, a Discord bot for YouTube notifications and server verification
+- Currently learning **CCNA**, Linux administration, and network troubleshooting
+- Working towards a career in **network engineering**
 
 <hr />
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,java,flask,react,sqlite,postgresql" alt="Programming languages and frameworks" />
@@ -39,7 +39,7 @@ I'm an IT student interested in **computer networking, infrastructure, Linux, an
 
 <hr />
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
@@ -60,7 +60,7 @@ I'm an IT student interested in **computer networking, infrastructure, Linux, an
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🪐 <a href="https://github.com/palmtreepaniko/cosmopings">Cosmopings</a></h3>
+      <h3><a href="https://github.com/palmtreepaniko/cosmopings">Cosmopings</a></h3>
       <p>A Discord bot that monitors YouTube uploads and livestreams.</p>
       <ul>
         <li>Detect new uploads and livestreams</li>
@@ -85,7 +85,7 @@ I'm an IT student interested in **computer networking, infrastructure, Linux, an
 
 <hr />
 
-## 📚 Areas of Interest
+## Areas of Interest
 
 <table>
   <tr>
@@ -100,11 +100,11 @@ I'm an IT student interested in **computer networking, infrastructure, Linux, an
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💻 Development</h3>
+      <h3>Development</h3>
       Python · Java · Flask · React · SQLite · PostgreSQL
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ Automation & Tools</h3>
+      <h3>Automation & Tools</h3>
       Git · GitHub · Discord bots · Webhooks · API integration
     </td>
   </tr>
@@ -112,7 +112,7 @@ I'm an IT student interested in **computer networking, infrastructure, Linux, an
 
 <hr />
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=palmtreepaniko&theme=github_dark" alt="GitHub stats" />
@@ -125,7 +125,7 @@ I'm an IT student interested in **computer networking, infrastructure, Linux, an
 
 <hr />
 
-## 📫 Find Me
+## Find Me
 
 <p align="center">
   <a href="https://github.com/palmtreepaniko"><img src="https://img.shields.io/badge/GitHub-palmtreepaniko-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
