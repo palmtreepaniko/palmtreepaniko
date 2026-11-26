@@ -98,7 +98,7 @@ Currently learning, building practical projects, and working towards a career in
 
 <p align="center">
   <a href="https://github.com/palmtreepaniko"><img src="https://img.shields.io/badge/GitHub-View%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://discord.com"><img src="https://img.shields.io/badge/Discord-palmtree__panik-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Discord-palmtree__panik-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </p>
 
 <p align="center">
