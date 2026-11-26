@@ -1,99 +1,131 @@
-<div align="center">
+# Hey, I'm palmtreepaniko 👋
 
-# 👋 Hi, I'm palmtreepaniko
+![Profile Views](https://komarev.com/ghpvc/?username=palmtreepaniko&color=blueviolet&style=flat-square&label=Profile+Views)
 
-### IT Student • Networking & Infrastructure • Python
+**IT Student · Networking & Infrastructure · Python**
 
-Interested in computer networks, Linux, system administration and automation.
+I'm an IT student interested in computer networks, infrastructure, Linux, and automation. I enjoy building practical tools, learning how systems communicate, and troubleshooting things when they break.
 
-[![GitHub](https://img.shields.io/badge/GitHub-palmtreepaniko-181717?style=for-the-badge&logo=github)](https://github.com/palmtreepaniko)
-[![Networking](https://img.shields.io/badge/Focus-Networking-1f6feb?style=for-the-badge&logo=cisco&logoColor=white)](https://github.com/palmtreepaniko)
-[![CCNA](https://img.shields.io/badge/Learning-CCNA-0A8FDC?style=for-the-badge&logo=cisco&logoColor=white)](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html)
-
-</div>
+- 🌐 Focused on **networking, infrastructure, and system administration**
+- 🔧 Currently building **Netwatch**, a network monitoring dashboard
+- 🤖 Built **Cosmopings**, a Discord bot for YouTube notifications and server verification
+- 🌱 Currently learning **CCNA**, Linux, and network troubleshooting
+- 🎯 Working towards a future in **network engineering**
 
 ---
 
-## 🧬 About Me
+## Tech Stack
 
-I'm an IT student building practical experience in **networking, infrastructure and system administration**.
+<table>
+  <tr>
+    <th align="left">Category</th>
+    <th align="left">Technologies & Tools</th>
+  </tr>
+  <tr>
+    <td><b>🌐 Networking</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/-TCP%2FIP-245B8F?style=flat-square" alt="TCP/IP"/>
+      <img src="https://img.shields.io/badge/-VLANs-245B8F?style=flat-square" alt="VLANs"/>
+      <img src="https://img.shields.io/badge/-DHCP-245B8F?style=flat-square" alt="DHCP"/>
+      <img src="https://img.shields.io/badge/-Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Packet Tracer"/>
+      <img src="https://img.shields.io/badge/-CCNA_in_progress-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="CCNA in progress"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🐧 Systems & Infrastructure</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+      <img src="https://img.shields.io/badge/-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+      <img src="https://img.shields.io/badge/-Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows"/>
+      <img src="https://img.shields.io/badge/-VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" alt="VirtualBox"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>📡 Monitoring & Automation</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/-ICMP_Ping-5B4B9A?style=flat-square" alt="ICMP Ping"/>
+      <img src="https://img.shields.io/badge/-Discord_Webhooks-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord Webhooks"/>
+      <img src="https://img.shields.io/badge/-YouTube_Data_API-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube Data API"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>💻 Languages & Frameworks</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+      <img src="https://img.shields.io/badge/-Flask-222222?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+      <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🗄️ Databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+      <img src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🔧 Development Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+      <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+      <img src="https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+    </td>
+  </tr>
+</table>
 
-- 🔭 Currently building **Netwatch**, a network monitoring dashboard.
-- 🤖 Developed **Cosmopings**, a Discord bot for YouTube notifications and server verification.
-- 🌱 Learning **CCNA**, Linux administration and network troubleshooting.
-- 🧩 Interested in monitoring, automation and how systems communicate.
-- 🎯 Working towards a career in **network engineering**.
+---
 
-## 🛠️ Tech Stack
+## Featured Projects
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,react,java,sqlite,linux,ubuntu,windows,git,github,vscode&perline=6" alt="Python, Flask, React, Java, SQLite, Linux, Ubuntu, Windows, Git, GitHub and VS Code" />
-</div>
-
-<div align="center">
-
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-Network_Labs-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-Virtualization-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-![Discord.py](https://img.shields.io/badge/Discord.py-Bot_Development-5865F2?style=flat-square&logo=discord&logoColor=white)
-
-</div>
-
-## 🚀 Featured Projects
-
-### 🖥️ [Netwatch](https://github.com/palmtreepaniko/netwatch)
-
-A network monitoring dashboard built with Flask, React and SQLite.
-
-- Monitor devices using ICMP ping.
-- Track online/offline status and monitoring history.
-- View uptime statistics.
-- Receive Discord alerts when devices go offline or recover.
-
-**Stack:** Python · Flask · React · SQLite · Discord Webhooks
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/palmtreepaniko/netwatch">Netwatch</a></h3>
+      <p>A network monitoring dashboard for checking device availability, tracking status and uptime, keeping check history, and sending Discord alerts when devices go offline or recover.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/Flask-222222?style=flat-square&logo=flask" alt="Flask"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" alt="React"/>
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite" alt="SQLite"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/palmtreepaniko/cosmopings">Cosmopings</a></h3>
+      <p>A Discord bot that monitors YouTube uploads and livestreams, sends automated notifications, manages scheduled livestream announcements, and provides a custom server verification system.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white" alt="discord.py"/>
+        <img src="https://img.shields.io/badge/YouTube_API-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube API"/>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/palmtreepaniko/netwatch/main/netwatch-dashboard.png" width="90%" alt="Netwatch dashboard preview" />
+  <a href="https://github.com/palmtreepaniko/netwatch">
+    <img src="https://raw.githubusercontent.com/palmtreepaniko/netwatch/main/netwatch-dashboard.png" width="85%" alt="Netwatch dashboard preview"/>
+  </a>
 </p>
-
-### 🪐 [Cosmopings](https://github.com/palmtreepaniko/cosmopings)
-
-A Discord bot that monitors YouTube uploads and livestreams.
-
-- Detect new uploads and livestreams.
-- Send automated Discord notifications.
-- Manage scheduled livestream announcements.
-- Provide a custom server verification system.
-
-**Stack:** Python · discord.py · YouTube Data API
-
-## 🌐 Areas of Interest
-
-- **Networking:** TCP/IP, OSI model, VLANs, DHCP, subnetting and switching.
-- **Systems:** Linux, Ubuntu, Windows and virtualization.
-- **Development:** Python, Flask, Java and React.
-- **Tools:** Cisco Packet Tracer, Git, GitHub and VirtualBox.
-
-## 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=palmtreepaniko&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-  <br />
-  <img src="https://komarev.com/ghpvc/?username=palmtreepaniko&label=Profile%20Views&style=flat" alt="Profile views" />
-</div>
-
-## 🔗 Find Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-palmtreepaniko-181717?style=for-the-badge&logo=github)](https://github.com/palmtreepaniko)
-![Discord](https://img.shields.io/badge/Discord-palmtree__panik-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-
-</div>
 
 ---
 
-<div align="center">
+## Currently Learning
 
-*Learning by building. Troubleshooting by doing.*
+- Network fundamentals: TCP/IP, OSI model, subnetting, VLANs, and switching
+- Cisco networking through Packet Tracer and CCNA studies
+- Linux and system administration
+- Python scripting and automation
 
-</div>
+---
+
+## Language Stats
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=palmtreepaniko&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=8b9dc3)
+
+---
+
+## Let's Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-palmtreepaniko-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/palmtreepaniko)
+![Discord](https://img.shields.io/badge/Discord-palmtree__panik-5865F2?style=flat-square&logo=discord&logoColor=white)
