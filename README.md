@@ -1,7 +1,3 @@
- <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10091f,50:39216b,100:160d2c&height=190&section=header&text=palmtreepaniko&fontSize=48&fontColor=e9d5ff&fontAlignY=38&animation=fadeIn" width="100%" />
-</p>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=C4A7FF&center=true&vCenter=true&width=650&lines=building+things%2C+breaking+things%2C+learning.;somewhere+between+packets+and+stars.;networking+student+%7C+python+enthusiast" />
 </p>
